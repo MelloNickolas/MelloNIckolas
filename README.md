@@ -19,9 +19,9 @@
 ---
 
 ## 🌌 Sobre
-Tudo começou com jogos: eu queria entender por que um glitch acontecia. Essa curiosidade virou profissão.
-Hoje estudo Ciência da Computação na UNISAGRADO, com foco em **back-end com C#/.NET** e front-end com **React**.
-Meu objetivo é fazer com que qualquer pessoa consiga usar a tecnologia e ter a vida facilitada por ela.
+Tudo começou com jogos: eu queria entender por que um glitch acontecia. Essa curiosidade virou profissão.  
+Hoje estudo Ciência da Computação na UNISAGRADO, com foco em **back-end com C#/.NET** e front-end com **React**.  
+Meu objetivo é fazer com que qualquer pessoa consiga usar a tecnologia e ter a vida facilitada por ela.  
 Busco minha primeira vaga como dev full-stack júnior, de preferência na região de São Paulo.
 
 ---
@@ -30,30 +30,30 @@ Busco minha primeira vaga como dev full-stack júnior, de preferência na regiã
 
 ### Clientes reais
 
-🎤 **[Zero14](https://github.com/MelloNickolas/Zero14)** · [grupozero14.com.br](https://grupozero14.com.br)
-Site do Grupo Zero 14 com painel administrativo próprio (CMS): agenda de shows, galeria, clipes e biografia, tudo gerenciável pelo cliente. O site gerou mais contatos para o grupo.
+🎤 **[Zero14](https://github.com/MelloNickolas/Zero14)** · [grupozero14.com.br](https://grupozero14.com.br)  
+Site do Grupo Zero 14 com painel administrativo próprio (CMS): agenda de shows, galeria, clipes e biografia, tudo gerenciável pelo cliente. O site gerou mais contatos para o grupo.  
 `React` `TypeScript` `.NET 9` `EF Core` `PostgreSQL` `Docker`
 
-🏛️ **[GuerraArq](https://github.com/MelloNickolas/GuerraArq)** · [guerraarq.com.br](https://guerraarq.com.br)
-Portfólio do estúdio Guerra Arquitetura, com painel admin para o arquiteto publicar projetos e galerias sozinho.
+🏛️ **[GuerraArq](https://github.com/MelloNickolas/GuerraArq)** · [guerraarq.com.br](https://guerraarq.com.br)  
+Portfólio do estúdio Guerra Arquitetura, com painel admin para o arquiteto publicar projetos e galerias sozinho.  
 `React` `Vite` `TypeScript` `ASP.NET Core 9` `PostgreSQL` `Cloudinary`
 
-⚡ **[EletroFranca](https://github.com/MelloNickolas/EletroFranca)**
-Site institucional one-page da Eletrofrança, empresa de manutenções elétricas residenciais, com animações de scroll e um raio 3D na abertura. Feito sem framework e com imagens otimizadas de ~20 MB para ~1,3 MB.
+⚡ **[EletroFranca](https://github.com/MelloNickolas/EletroFranca)**  
+Site institucional one-page da Eletrofrança, empresa de manutenções elétricas residenciais, com animações de scroll e um raio 3D na abertura. Feito sem framework e com imagens otimizadas de ~20 MB para ~1,3 MB.  
 `HTML` `CSS` `JavaScript` `GSAP` `Three.js`
 
 ### Projetos de conclusão
 
-📦 **[Vortex](https://github.com/MelloNickolas/Vortex-Solo)** · TCC Itera360, individual
-Sistema de gestão comercial com clientes, produtos, vendas, estoque e relatórios com IA. Desenvolvido do zero, sem IA no processo.
+📦 **[Vortex](https://github.com/MelloNickolas/Vortex-Solo)** · TCC Itera360, individual  
+Sistema de gestão comercial com clientes, produtos, vendas, estoque e relatórios com IA. Desenvolvido do zero, sem IA no processo.  
 `.NET 9` `5 camadas` `SQL Server` `React 19` `JWT`
 
-✅ **[Tarefa360](https://github.com/MelloNickolas/Tarefa360)** · TCC Itera360, em equipe (Scrum)
-Gestão de tarefas e equipes. Fui responsável pelo **back-end**: API em .NET com Dapper, autenticação JWT, 2FA e CAPTCHA.
+✅ **[Tarefa360](https://github.com/MelloNickolas/Tarefa360)** · TCC Itera360, em equipe (Scrum)  
+Gestão de tarefas e equipes. Fui responsável pelo **back-end**: API em .NET com Dapper, autenticação JWT, 2FA e CAPTCHA.  
 `C#` `.NET` `Dapper` `JWT`
 
-🐾 **[MyTcc](https://github.com/MelloNickolas/MyTcc)** · TCC da ETEC
-Aplicação web de adoção de animais. Desenvolvimento completo por mim: API, front-end e banco.
+🐾 **[MyTcc](https://github.com/MelloNickolas/MyTcc)** · TCC da ETEC  
+Aplicação web de adoção de animais. Desenvolvimento completo por mim: API, front-end e banco.  
 `Java` `Spring Boot` `React`
 
 ---
@@ -71,7 +71,7 @@ Aplicação web de adoção de animais. Desenvolvimento completo por mim: API, f
 ---
 
 ## 👾 Nebula
-Desde 2025 sou fundador da **Nebula**, meu estúdio de design e desenvolvimento: mais de 100 clientes atendidos em design para redes sociais e sites completos com painel administrativo.
+Desde 2025 sou fundador da **Nebula**, meu estúdio de design e desenvolvimento: mais de 100 clientes atendidos em design para redes sociais e sites completos com painel administrativo.  
 [Instagram da Nebula](https://instagram.com/_nebula_designs_)
 
 ---
